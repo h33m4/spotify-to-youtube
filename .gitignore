@@ -1,0 +1,24 @@
+# Secrets and login tokens: never commit these
+client_secret*.json
+yt_token.json
+.spotify_token_cache
+.cache*
+.env
+
+# Per-playlist output from running the script
+transfer_*.json
+matches_*.csv
+
+# Virtual environment (this folder is itself the venv)
+bin/
+include/
+lib/
+lib64
+pyvenv.cfg
+.venv/
+venv/
+
+# Python / macOS
+__pycache__/
+*.pyc
+.DS_Store
