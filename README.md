@@ -3,7 +3,7 @@
 Copies a Spotify playlist to a new YouTube playlist. For each track it searches
 YouTube Music and picks the result whose length is closest to the Spotify
 track, also weighing how well the title and artist match. Live versions,
-remixes, covers, sped-up edits and the like score lower unless the Spotify
+remixes, covers, sped-up edits etc score lower unless the Spotify
 title has the same word.
 
 ## Setup
@@ -38,7 +38,7 @@ Then build the playlist:
 python spotify_to_youtube.py "https://open.spotify.com/playlist/XXXX" --privacy unlisted --name "My Playlist"
 ```
 
-Quote the URL: zsh treats the `?` in it as a wildcard.
+Put the URL in quotes, since zsh treats the `?` as a wildcard.
 
 | Option | Meaning |
 | --- | --- |
